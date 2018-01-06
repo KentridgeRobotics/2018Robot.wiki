@@ -1,1 +1,4 @@
-Welcome to the 2018Robot wiki!
+# Getting started
+
+2018 FRC Control System: http://wpilib.screenstepslive.com/s/currentCS
+
