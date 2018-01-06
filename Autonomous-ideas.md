@@ -16,6 +16,7 @@ Cross the autonomous line
 -	Avoid crossing into the opponent’s territory
 -	See the tape on the field
 -	Count the number of different white/black colors of tape to cross, don’t cross too many.
+- We will need to have bright underlights so our light sensors can tell if we're over white tape, black tape, or carpet.
 
 Placing cubes – switches
 -	Need to know which side is ours. This is randomly determined at match start time!!!!!!!!!!!!!!!!! 
