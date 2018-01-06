@@ -16,10 +16,11 @@ Cross the autonomous line
 -	Avoid crossing into the opponent’s territory
 -	See the tape on the field
 -	Count the number of different white/black colors of tape to cross, don’t cross too many.
-- We will need to have bright underlights so our light sensors can tell if we're over white tape, black tape, or carpet.
+- We will need to have bright underlights so our light sensors can tell if we're over white tape, black tape, blue tape, red tape, or carpet.
+- We will need some kind of camera or light sensor.
 
 Placing cubes – switches
--	Need to know which side is ours. This is randomly determined at match start time!!!!!!!!!!!!!!!!! 
+-	Need to know which side is ours. This is randomly determined at match start time. http://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/826278-2018-game-data-details 
 -	We start off with one cube on the robot.
 -	Need to be able to go to the correct switch side from any starting location.
 -	There are vision targets on either side of the switch
@@ -31,7 +32,7 @@ Placing cubes – scale
 -	4’ for low position
 -	5’ for neutral
 -	6’ for high position
--	Need to know which side is ours. This is randomly determined at match start time!!!!!!!!!!!!!!!!! 
+-	Need to know which side is ours. This is randomly determined at match start time, and available from the field. http://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/826278-2018-game-data-details 
 -	Ideally go straight along the side, so we don’t need to cross the field?
 -	Need to be able to go to the correct switch side from any starting location.
 
