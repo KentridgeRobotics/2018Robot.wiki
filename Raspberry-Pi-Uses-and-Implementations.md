@@ -1,4 +1,3 @@
-## Raspberry Pi
 ### High-level Requirements 
 ***
 Vision for autonomous and Tele-op which can be used to aid in the accomplishment of multiple tasks.                            
