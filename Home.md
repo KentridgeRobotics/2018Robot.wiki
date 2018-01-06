@@ -1,4 +1,6 @@
 # Getting started
 
-2018 FRC Control System: http://wpilib.screenstepslive.com/s/currentCS
+* [2018 FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
+
+* [Current Part Spreadsheet](https://docs.google.com/spreadsheets/d/1HChJYSQEvW2z44hFTRAUQ02l5TCaDWO_-SYLXsXDlG4)
 
