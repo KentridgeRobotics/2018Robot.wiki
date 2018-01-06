@@ -2,20 +2,20 @@ Autonomous
 
 How we make points
 Cross the autonomous line
--	Able to see the auto line
-o	Might not be needed if we can measure exactly how far we go down the field.
+- Able to see the auto line
+- Might not be needed if we can measure exactly how far we go down the field.
 -	Able to see and avoid other robots
-o	Handle the case of another robot steering into the path that we want to use
-o	This can make accounting of position more difficult, so we need to keep track of how far we’ve gone down the field, how far left, how far right, and what direction we’re facing.
-o	Can be implemented as stop and wait for others.
+-	Handle the case of another robot steering into the path that we want to use
+-	This can make accounting of position more difficult, so we need to keep track of how far we’ve gone down the field, how far left, how far right, and what direction we’re facing.
+-	Can be implemented as stop and wait for others.
 -	Steer to get clear of obstacles and across the line
 -	Know how far you’ve gone
 -	Be to know when we cross the line
-o	Can be something that we know by definition. We don’t need to see the line, just to know how far to go to cross it.
+-	Can be something that we know by definition. We don’t need to see the line, just to know how far to go to cross it.
 -	Be able to stop if we cross the line
 -	Avoid crossing into the opponent’s territory
-o	See the tape on the field
-o	Count the number of different white/black colors of tape to cross, don’t cross too many.
+-	See the tape on the field
+-	Count the number of different white/black colors of tape to cross, don’t cross too many.
 
 Placing cubes – switches
 -	Need to know which side is ours. This is randomly determined at match start time!!!!!!!!!!!!!!!!! 
