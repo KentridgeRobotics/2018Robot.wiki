@@ -4,3 +4,5 @@
 
 * [Current Part Spreadsheet](https://docs.google.com/spreadsheets/d/1HChJYSQEvW2z44hFTRAUQ02l5TCaDWO_-SYLXsXDlG4)
 
+* [Talon SRX Libraries Documentation](https://github.com/CrossTheRoadElec/Phoenix-Documentation)
+
