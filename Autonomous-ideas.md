@@ -27,7 +27,7 @@ Placing cubes – switches
 -	Have to clear the switch fence: 1’ 6 ¾ “ high
 -	Need to drive to the correct vision target
 -	Need to push the cube off the robot
--       Maybe a distance sensor or a light sensor to determine when we have a "cube" in possession of the robot.
+-	Maybe a distance sensor or a light sensor to determine when we have a "cube" in possession of the robot.
 
 Placing cubes – scale
 -	4’ for low position
