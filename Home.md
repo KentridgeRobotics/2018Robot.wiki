@@ -6,3 +6,5 @@
 
 * [Talon SRX Libraries Documentation](https://github.com/CrossTheRoadElec/Phoenix-Documentation)
 
+* [Autonomous ideas](https://github.com/KentridgeRobotics/2018Robot/wiki/Autonomous-ideas)
+
