@@ -10,3 +10,5 @@
 
 * [Driving a robot using Mecanum drive](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599704-driving-a-robot-using-mecanum-drive)
 
+* [Details on how to make a Mecanum drive work](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/Drive_Code/custom_program_mecanum_drive.html)
+
