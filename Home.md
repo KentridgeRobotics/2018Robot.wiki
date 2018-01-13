@@ -8,3 +8,5 @@
 
 * [Autonomous ideas](https://github.com/KentridgeRobotics/2018Robot/wiki/Autonomous-ideas)
 
+* [Driving a robot using Mecanum drive](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599704-driving-a-robot-using-mecanum-drive)
+
