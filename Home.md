@@ -13,3 +13,5 @@
 * [Details on how to make a Mecanum drive work](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/Drive_Code/custom_program_mecanum_drive.html)
 
 * [How to connect a webcam to SmartDashboard](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-camera-server-on-the-roborio-2017)
+
+* [Raspberry Pi 3 pinout diagram from Microsoft](https://docs.microsoft.com/en-us/windows/iot-core/learn-about-hardware/pinmappings/pinmappingsrpi)
