@@ -15,3 +15,5 @@
 * [How to connect a webcam to SmartDashboard](https://wpilib.screenstepslive.com/s/currentCS/m/vision/l/669166-using-the-camera-server-on-the-roborio-2017)
 
 * [Raspberry Pi 3 pinout diagram from Microsoft](https://docs.microsoft.com/en-us/windows/iot-core/learn-about-hardware/pinmappings/pinmappingsrpi)
+
+* [Raspberyr Pi Sense HAT Pin Schematics](https://www.raspberrypi.org/app/uploads/2015/08/Sense-HAT-V1_0.pdf)
