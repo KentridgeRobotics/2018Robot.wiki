@@ -18,4 +18,5 @@
 
 * [Raspberry Pi Sense HAT Pin Schematics](https://www.raspberrypi.org/app/uploads/2015/08/Sense-HAT-V1_0.pdf)
 
+* [Wiring Adafruit RGB color sensor](https://learn.adafruit.com/adafruit-color-sensors?view=all)
 * [Raspberry Pi Python driver for Adafruit RGB color sensor](https://github.com/adafruit/Adafruit_Python_TCS34725)
