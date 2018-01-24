@@ -17,3 +17,5 @@
 * [Raspberry Pi 3 pinout diagram from Microsoft](https://docs.microsoft.com/en-us/windows/iot-core/learn-about-hardware/pinmappings/pinmappingsrpi)
 
 * [Raspberry Pi Sense HAT Pin Schematics](https://www.raspberrypi.org/app/uploads/2015/08/Sense-HAT-V1_0.pdf)
+
+* [Raspberry Pi Python driver for Adafruit RGB color sensor](https://github.com/adafruit/Adafruit_Python_TCS34725)
