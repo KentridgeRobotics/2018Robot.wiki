@@ -1,5 +1,7 @@
 # Getting started
 
+* [Resources for Learning Java](https://github.com/KentridgeRobotics/2018Robot/wiki/Resources-for-learning-Java)
+
 * [2018 FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
 
 * [Current Part Spreadsheet](https://docs.google.com/spreadsheets/d/1HChJYSQEvW2z44hFTRAUQ02l5TCaDWO_-SYLXsXDlG4)
