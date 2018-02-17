@@ -24,4 +24,6 @@
 
 * [Raspberry Pi Python driver for Adafruit RGB color sensor](https://github.com/adafruit/Adafruit_Python_TCS34725)
 
+* [How to Set Up Raspberry Pi Zero for an I2C Sensor](https://www.maxbotix.com/Setup-Raspberry-Pi-Zero-for-i2c-Sensor-151/)
+
 * [Interfacing a Raspberry Pi with an Ultrasonic Sensor](https://www.maxbotix.com/Raspberry-Pi-with-Ultrasonic-Sensors-144)
