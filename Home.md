@@ -4,6 +4,8 @@
 
 * [2018 FRC Control System](http://wpilib.screenstepslive.com/s/currentCS)
 
+* [2018 FRC Game Data](http://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/826278-2018-game-data-details)
+
 * [Current Part Spreadsheet](https://docs.google.com/spreadsheets/d/1HChJYSQEvW2z44hFTRAUQ02l5TCaDWO_-SYLXsXDlG4)
 
 * [Talon SRX Libraries Documentation](https://github.com/CrossTheRoadElec/Phoenix-Documentation)
