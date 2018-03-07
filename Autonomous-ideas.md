@@ -19,15 +19,16 @@ Cross the autonomous line
 - We will need to have bright underlights so our light sensors can tell if we're over white tape, black tape, blue tape, red tape, or carpet.
 - We will need some kind of camera or light sensor.
 
-Placing cubes – switches
+# Placing cubes – switches
 - Need to know which side is ours. This is randomly determined at match start time. We can get this information from the driver station just before entering autonomous mode. http://wpilib.screenstepslive.com/s/currentCS/m/getting_started/l/826278-2018-game-data-details 
-- We start off with one cube on the robot.
-- Need to be able to go to the correct switch side from any starting location.
-- There are vision targets on either side of the switch
-- Have to clear the switch fence: 1’ 6 ¾ “ high
-- Need to drive to the correct vision target
-- Need to push the cube off the robot
-- Maybe a distance sensor or a light sensor to determine when we have a "cube" in possession of the robot.
+- We start off with zero cubes on the robot (current design)
+- Need to navigate to the nearest cube
+- Pick up the cube by driving forward with the hugger in intake mode
+- Go to the correct side of the switch, based on the color assignment for the field and our starting position.
+- There are vision targets on either side of the switch. Drive to the target.
+- Lift the box high enough to clear the switch fence: 1’ 6 ¾ “ high
+- Push the cube off the robot by running the hugger in push mode
+- (Optional) Look for another cube and start again!
 
 Placing cubes – scale
 - 4’ for low position
